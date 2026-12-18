@@ -1,0 +1,22 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Binários grandes / ferramentas
+cloudflared.exe
+*.exe
+
+# Página TikTok guardada (contém webId / encryptedWebid)
+tiktok-page.html
+
+# Logs
+*.log
+
+# Lixo de sistema
+__MACOSX/
+.DS_Store
+Thumbs.db
+
+# Ambiente
+.env
+.env.*
