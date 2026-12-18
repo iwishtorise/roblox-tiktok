@@ -12,6 +12,10 @@ tiktok-page.html
 # Logs
 *.log
 
+# Screenshots / imagens de desenvolvimento
+screen*.png
+crop-*.png
+
 # Lixo de sistema
 __MACOSX/
 .DS_Store

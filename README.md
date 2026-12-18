@@ -1,6 +1,6 @@
 # Roblox + TikTok
 
-Cópia do projeto de integração TikTok → Roblox (sem `node_modules` nem `__MACOSX`).
+Projeto de integração TikTok → Roblox (sem `node_modules`, `__MACOSX` nem screenshots).
 
 ## Conteúdo principal
 
@@ -10,13 +10,13 @@ Cópia do projeto de integração TikTok → Roblox (sem `node_modules` nem `__M
 - `tiktok-roblox/` — servidor Node.js (`server.mjs`, `server.js`, `package.json`) que liga o TikTok ao Roblox Studio.
 - `iniciar-tiktok.bat`, `*.ps1`, `*.mjs` — arranque e deploy.
 - `*.json` (`mcp-*`, `*-call.json`) — payloads de chamadas MCP/Studio.
-- `screen*.png`, `crop-*.png` — screenshots de desenvolvimento.
 
 ## Excluído do Git (ver `.gitignore`)
 
 - `cloudflared.exe` (52,8 MB — binário grande, não versionar)
 - `tiktok-page.html` (página TikTok guardada com identificadores `webId` / `encryptedWebid`)
 - `*.log` (logs de túnel/servidor)
+- `screen*.png`, `crop-*.png` (screenshots de desenvolvimento — removidos do repo)
 - `node_modules/`, `__MACOSX/`, `.DS_Store`
 
 ## Como executar
@@ -28,7 +28,3 @@ node server.mjs
 ```
 
 O servidor lê a chave de assinatura de `process.env.EULER_KEY` (não há chaves no código).
-
-## Original
-
-Preservado em `Documents\Qoder\2026-11-17\d393da8c`.
